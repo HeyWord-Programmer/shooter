@@ -14,7 +14,7 @@ mixer.music.play()
 font.init()
 font1 = font.Font(None, 36)
 
-TEST_MODE = True        #Режим тестировщика (жизни бесконечны)
+TEST_MODE = False        #Режим тестировщика (жизни бесконечны)
 score = 0
 lost = 0
 
